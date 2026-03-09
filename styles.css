@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.food-class {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food-class:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.illustration {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 1.5rem;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    position: relative;
+}
+
+/* Carbohydrates - Golden grain illustration */
+.carbs {
+    background: linear-gradient(135deg, #f5d547 0%, #f9e79f 100%);
+}
+
+.carbs::before {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 100px;
+    background: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 10px,
+        rgba(200, 150, 0, 0.3) 10px,
+        rgba(200, 150, 0, 0.3) 20px
+    );
+    border-radius: 50%;
+}
+
+/* Proteins - Muscle/strength illustration */
+.protein {
+    background: linear-gradient(135deg, #e74c3c 0%, #e8847f 100%);
+}
+
+.protein::before {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 80px;
+    background: radial-gradient(circle at 30% 40%, rgba(255, 255, 255, 0.4), transparent 50%);
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+/* Fats - Oil droplet illustration */
+.fats {
+    background: linear-gradient(135deg, #f39c12 0%, #f8c471 100%);
+}
+
+.fats::before {
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 70px;
+    background: radial-gradient(ellipse 40% 60% at 50% 40%, rgba(255, 255, 255, 0.5), transparent);
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+}
+
+/* Vitamins - Colorful fruits illustration */
+.vitamins {
+    background: linear-gradient(135deg, #3498db 0%, #85c1e9 100%);
+}
+
+.vitamins::before {
+    content: '';
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background: 
+        radial-gradient(circle 20px at 20% 20%, #e74c3c, transparent),
+        radial-gradient(circle 20px at 80% 20%, #f39c12, transparent),
+        radial-gradient(circle 20px at 50% 70%, #27ae60, transparent);
+    opacity: 0.7;
+}
+
+/* Minerals - Crystal/mineral illustration */
+.minerals {
+    background: linear-gradient(135deg, #9b59b6 0%, #d7bde2 100%);
+}
+
+.minerals::before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 40px solid transparent;
+    border-right: 40px solid transparent;
+    border-bottom: 70px solid rgba(255, 255, 255, 0.4);
+    opacity: 0.8;
+}
+
+.minerals::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 30px solid transparent;
+    border-right: 30px solid transparent;
+    border-bottom: 50px solid rgba(255, 255, 255, 0.3);
+    top: 20px;
+    left: 45px;
+}
+
+/* Water - Wave illustration */
+.water {
+    background: linear-gradient(135deg, #1abc9c 0%, #48c9b0 100%);
+}
+
+.water::before {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 60px;
+    background: 
+        radial-gradient(ellipse 60px 20px at 50% 30%, rgba(255, 255, 255, 0.5), transparent),
+        radial-gradient(ellipse 60px 20px at 50% 50%, rgba(255, 255, 255, 0.3), transparent);
+    border-radius: 50%;
+}
+
+.food-class h2 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1.8rem;
+}
+
+.food-class p {
+    color: #555;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.examples {
+    list-style: none;
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+}
+
+.examples li {
+    padding: 0.5rem 0;
+    color: #333;
+    font-weight: 500;
+}
+
+.examples li:not(:last-child) {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+footer {
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+        gap: 1.5rem;
+    }
+
+    .food-class {
+        padding: 1.5rem;
+    }
+
+    .illustration {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        padding: 0.5rem;
+    }
+
+    .food-class h2 {
+        font-size: 1.3rem;
+    }
+
+    .food-class p {
+        font-size: 0.9rem;
+    }
+
+    .examples {
+        padding: 0.75rem;
+    }
+
+    .examples li {
+        padding: 0.4rem 0;
+        font-size: 0.9rem;
+    }
+}
